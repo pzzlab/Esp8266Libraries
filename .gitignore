@@ -1,0 +1,8 @@
+# Arduino GitIgonre 
+*.bak
+*.lnk
+*.gz
+*.zip
+*.rar
+*.jar
+.history
